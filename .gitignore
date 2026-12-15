@@ -1,0 +1,27 @@
+# Priklausomybės
+node_modules/
+vendor/
+venv/
+.venv/
+__pycache__/
+
+# Build rezultatai
+dist/
+build/
+target/
+out/
+
+# Aplinkos kintamieji
+.env
+.env.*
+!.env.example
+
+# IDE ir OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Žurnalai
+*.log
