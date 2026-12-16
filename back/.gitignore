@@ -1,0 +1,6 @@
+# Ignore environment files that may contain configuration or secrets
+.env
+.env.*
+
+# Keep the example environment file in the repository
+!.env.example
