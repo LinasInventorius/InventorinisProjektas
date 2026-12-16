@@ -22,3 +22,7 @@ Bendra projekto struktūra: Frontend, Backend ir dokumentacija laikomi atskiruos
 2. Backend nurodymai: [back/README.md](back/README.md)
 3. Frontend nurodymai: [front/README.md](front/README.md)
 4. Dokumentacija: [docs/README.md](docs/README.md)
+
+## Projekto aplinkos kintamieji
+
+Paruošti aplinkos kintamieji, kad slaptažodžiai, duomenų bazės prisijungimo duomenys, API adresai ir kiti konfigūraciniai nustatymai nebūtų saugomi tiesiogiai programiniame kode
