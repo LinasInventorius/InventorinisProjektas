@@ -1,0 +1,183 @@
+
+.global-header {
+  width: 100%;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.global-header__content {
+  width: 100%;
+  max-width: 866px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+/* Brand */
+.global-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  text-decoration: none;
+  color: inherit;
+}
+
+.global-header__logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #6540b5;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.global-header__logo svg {
+  width: 21px;
+  height: 21px;
+}
+
+.global-header__name {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+/* Home badge */
+.global-header__badge {
+  padding: 6px 11px;
+  border-radius: 20px;
+
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+}
+
+/* Back button */
+.global-header__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 8px 11px;
+  border-radius: 7px;
+
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+/* Light theme */
+.header-light {
+  color: #292438;
+}
+
+.header-light .global-header__badge {
+  background: #f0ecf8;
+  color: #777181;
+}
+
+.header-light .global-header__back {
+  background: #f2eefb;
+  color: #51466b;
+  border: 1px solid #e8e1f3;
+}
+
+.header-light .global-header__back:hover {
+  background: #e9e1f5;
+}
+
+/* Dark theme */
+.header-dark {
+  color: #e8edf5;
+}
+
+.header-dark .global-header__badge {
+  background: #202b3b;
+  color: #aab5c5;
+}
+
+.header-dark .global-header__back {
+  background: #202b3b;
+  color: #d3dbea;
+  border: 1px solid #2b394b;
+}
+
+.header-dark .global-header__back:hover {
+  background: #29374a;
+}
+
+/* Automatic system theme */
+@media (prefers-color-scheme: dark) {
+  .header-auto {
+    color: #e8edf5;
+  }
+
+  .header-auto .global-header__badge {
+    background: #202b3b;
+    color: #aab5c5;
+  }
+
+  .header-auto .global-header__back {
+    background: #202b3b;
+    color: #d3dbea;
+    border: 1px solid #2b394b;
+  }
+
+  .header-auto .global-header__back:hover {
+    background: #29374a;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .header-auto {
+    color: #292438;
+  }
+
+  .header-auto .global-header__badge {
+    background: #f0ecf8;
+    color: #777181;
+  }
+
+  .header-auto .global-header__back {
+    background: #f2eefb;
+    color: #51466b;
+    border: 1px solid #e8e1f3;
+  }
+
+  .header-auto .global-header__back:hover {
+    background: #e9e1f5;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .global-header {
+    padding: 16px;
+  }
+
+  .global-header__logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  .global-header__name {
+    font-size: 13px;
+  }
+
+  .global-header__back {
+    font-size: 10px;
+    padding: 7px 9px;
+  }
+}
